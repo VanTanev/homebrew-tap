@@ -1,11 +1,3 @@
-# Homebrew Formula template for VanTanev/homebrew-tap (Formula/bloodmem.rb).
-# The release workflow populates 0.1.0 and __SHA256_*__ placeholders from
-# SHA256SUMS.txt and attaches the ready-to-publish bloodmem.rb to each release.
-# A Formula (rather than a Cask) avoids macOS download quarantine on CLI binaries.
-# Install once published:
-#   brew install VanTanev/tap/bloodmem
-#   bmem init
-
 class Bloodmem < Formula
   desc "Permanent, append-only memory CLI for AI agents"
   homepage "https://github.com/VanTanev/bloodmem"
