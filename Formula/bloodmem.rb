@@ -1,7 +1,7 @@
 class Bloodmem < Formula
   desc "Permanent, append-only memory CLI for AI agents"
   homepage "https://github.com/VanTanev/bloodmem"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
@@ -9,18 +9,18 @@ class Bloodmem < Formula
     depends_on arch: :arm64
 
     url "https://github.com/VanTanev/bloodmem/releases/download/v#{version}/bloodmem-macos-arm64.tar.gz"
-    sha256 "98d1daa11806b42bb95578a5a85990cf68eeed80320a1ac92465f4b5262c68e3"
+    sha256 "5234c9f9a013b54966d213e613cdf5a4665dd369d6121c2174a63e5bdc0bb21c"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/VanTanev/bloodmem/releases/download/v#{version}/bloodmem-linux-x86_64.tar.gz"
-      sha256 "17a8c7bc5919092b656814cbcebdfe2cb179035c5bf2b70d1f7d43340cd041e2"
+      sha256 "ccb3e4e5162bbacce68c56a6fa3ef7c72a420bfc1600447462f6d6583d28c4a7"
     end
 
     on_arm do
       url "https://github.com/VanTanev/bloodmem/releases/download/v#{version}/bloodmem-linux-arm64.tar.gz"
-      sha256 "972b35157b1999e98c7b9bacf4f779a5f1b799d9504bc8cbf1b32202f3d5a6f7"
+      sha256 "9760ffbe71849b75db4064d0adadcf45caf02343a6b05d57da729a2d4af635a3"
     end
   end
 
